@@ -4,10 +4,24 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>szines-blog-csengeri-marcell</title>
+    <link rel="stylesheet" href="./src/style.css" />
+    <title>Színes Blog, Csengeri Marcell</title>
   </head>
+
   <body>
-    <div id="app"></div>
+    <form id="blogForm">
+      <label for="CIM">Bejegyzés Címe</label>
+      <input type="text" id="CIM" placeholder="Bejegyzés címe" />
+
+      <label for="TARTALOM">Bejegyzés Tartalma</label>
+      <input type="text" id="TARTALOM" placeholder="Bejegyzés tartalma" />
+
+      <input type="color" id="SZIN" value="#0000ff" />
+
+      <input type="submit"></input>
+    </form>
+
+    <main id="BLOGOK"></main>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
